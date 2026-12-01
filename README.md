@@ -2,7 +2,8 @@
 #### Github（推荐）：https://github.com/fyonecon/ginlaravel
 
 ## 版本
-#### v1.9
+#### v1.9 
+#### 源码在Release里（tag=最新v1.8，2026/12）。这次改动，为了避免手写代码被AI白嫖。
 
 ## ⚠️本项目只在Git-hub、bit-bucket上官更，其他网站上的都是盗版。
 
